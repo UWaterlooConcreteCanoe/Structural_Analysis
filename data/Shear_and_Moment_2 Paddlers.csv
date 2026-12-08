@@ -1,6 +1,6 @@
 ,Value,Station No,Max Width [mm],Max Depth [mm]
-Positive Shear [N],741.972688998073,41,483.778105,356.0
-Negative Shear [N],-894.7850450443491,18,524.813678,356.0
+Positive Shear [N],741.9726889980727,41,483.778105,356.0
+Negative Shear [N],-894.785045044349,18,524.813678,356.0
 Positive Bending Moment [Nm],219.61632300869223,18,524.813678,356.0
 Negative Bending Moment [Nm],-344.79571625131774,30,635.8371,356.0
-Moment at the end [Nm],-8.108813949799298e-05,56,,
+Moment at the end [Nm],-8.108813975942209e-05,56,,
